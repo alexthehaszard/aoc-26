@@ -22,13 +22,13 @@ int main()
         input_data.push_back(data);
     }
 
-    constexpr auto result_count = 3uz;
     std::unordered_map<int, size_t> running_count;
     for (const auto new_data : input_data)
     {
         running_count[new_data]++;
     }
 
+    constexpr auto result_count = 3uz;
     std::vector<int> result_list{};
     for (std::size_t i{0}; i < result_count; i++)
     {
@@ -44,11 +44,9 @@ int main()
     std::size_t result{1};
     for (const auto result_num : result_list)
     {
-        std::cout << result_num << "\n";
         result *= result_num;
     }
     std::cout << "Result: " << result << "\n";
     
-
     return 0;
 }
