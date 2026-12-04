@@ -5,13 +5,16 @@ Data goes into a file named `datafile` in this directory.
 Run the program using `make`
 
 ```sh
-    make s1-run
-    make s2-run
+# star 1 solution
+make s1-run
+
+# star 2 solution
+make s2-run
 ```
 
 ## What it does
 
-This solution simply:
+This solution does the following:
 
 1. Extracts every number (as an int) from the file, and put it in a vector, O(n) time
 
@@ -51,7 +54,7 @@ for (std::size_t i{0}; i < result_count; i++)
 }
 ```
 
-4. Multiply each item in `running_count` together to get the final answer
+4. Multiply each item in `running_count` together to get the final answer. O(1) time
 
 ```cpp
 std::size_t result{1};
@@ -61,3 +64,7 @@ for (const auto result_num : result_list)
 }
 std::cout << "Result: " << result << "\n";
 ```
+
+### time complexity
+
+the solution has O(n) time complexity i think
